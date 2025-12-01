@@ -1,0 +1,114 @@
+{
+  "mensagem": "Catálogo carregado com sucesso!",
+  "total": 12,
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Notebook Gamer Pro",
+      "categoria": "Eletrônicos",
+      "preco": 4500.00,
+      "descricao": "Processador Intel i7, 16GB RAM, Placa RTX 3060, SSD 512GB.",
+      "imagem": "assets/images/notebook.png",
+      "estoque": 15
+    },
+    {
+      "id": 2,
+      "nome": "Mouse Gamer RGB",
+      "categoria": "Periféricos",
+      "preco": 150.00,
+      "descricao": "Sensor de 12000 DPI, 7 botões programáveis e iluminação Chroma.",
+      "imagem": "assets/images/mousegamer.png",
+      "estoque": 50
+    },
+    {
+      "id": 3,
+      "nome": "Mochila Tech Impermeável",
+      "categoria": "Acessórios",
+      "preco": 199.90,
+      "descricao": "Mochila com compartimento para notebook de até 17' e saída USB.",
+      "imagem": "assets/images/mochilaimperm.png",
+      "estoque": 30
+    },
+    {
+      "id": 4,
+      "nome": "Teclado Mecânico Switch Blue",
+      "categoria": "Periféricos",
+      "preco": 320.00,
+      "descricao": "Teclado Full Size com switches azuis táteis e anti-ghosting.",
+      "imagem": "assets/images/tecladoblue.png",
+      "estoque": 25
+    },
+    {
+      "id": 5,
+      "nome": "Monitor IPS 24 Polegadas",
+      "categoria": "Eletrônicos",
+      "preco": 899.00,
+      "descricao": "Tela Full HD, 75Hz, bordas ultrafinas e proteção ocular.",
+      "imagem": "assets/images/monitor24.png",
+      "estoque": 10
+    },
+    {
+      "id": 6,
+      "nome": "Headset Surround 7.1",
+      "categoria": "Periféricos",
+      "preco": 249.90,
+      "descricao": "Isolamento de ruído, microfone flexível e almofadas confortáveis.",
+      "imagem": "assets/images/headset.png",
+      "estoque": 40
+    },
+    {
+      "id": 7,
+      "nome": "Suporte Articulado de Mesa",
+      "categoria": "Acessórios",
+      "preco": 120.00,
+      "descricao": "Braço articulado a gás para monitores de 17 a 30 polegadas.",
+      "imagem": "assets/images/suportearticulado.png",
+      "estoque": 12
+    },
+    {
+      "id": 8,
+      "nome": "Webcam Full HD 1080p",
+      "categoria": "Periféricos",
+      "preco": 180.00,
+      "descricao": "Foco automático e correção de luz para streaming e reuniões.",
+      "imagem": "assets/images/webcam.png",
+      "estoque": 22
+    },
+    {
+      "id": 9,
+      "nome": "Mousepad Extra Grande",
+      "categoria": "Acessórios",
+      "preco": 65.00,
+      "descricao": "Tamanho 90x40cm, base emborrachada e superfície Speed.",
+      "imagem": "assets/images/mousepad.png",
+      "estoque": 60
+    },
+    {
+      "id": 10,
+      "nome": "Smartphone 5G 128GB",
+      "categoria": "Eletrônicos",
+      "preco": 2300.00,
+      "descricao": "Câmera tripla de 64MP, bateria de longa duração e tela AMOLED.",
+      "imagem": "assets/images/celular.png",
+      "estoque": 8
+    },
+    {
+      "id": 11,
+      "nome": "Tablet Gráfico para Design",
+      "categoria": "Periféricos",
+      "preco": 450.00,
+      "descricao": "Mesa digitalizadora com caneta sem bateria e 8192 níveis de pressão.",
+      "imagem": "assets/images/tablet.png",
+      "estoque": 18
+    },
+    {
+      "id": 12,
+      "nome": "Hub USB-C 5 em 1",
+      "categoria": "Acessórios",
+      "preco": 110.00,
+      "descricao": "Expanda suas conexões: HDMI 4K, 3x USB 3.0 e Leitor de Cartão.",
+      "imagem": "assets/images/hub.png",
+      "estoque": 35
+    }
+  ]
+}

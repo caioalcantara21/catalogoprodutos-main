@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo TechStore</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="header-container">
+                <h1>🛒 TechStore</h1>
+                <div class="header-info">
+                    <span id="carrinho-contador">0</span> item(ns) no carrinho
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="painel-controle">
+            <div class="filtros-container">
+                <input type="text" id="campo-busca" placeholder="Buscar produto...">
+                
+                <select id="filtro-categoria">
+                    <option value="todos">Todas as Categorias</option>
+                    <option value="Eletrônicos">Eletrônicos</option>
+                    <option value="Periféricos">Periféricos</option>
+                    <option value="Acessórios">Acessórios</option>
+                </select>
+
+                <select id="filtro-ordenacao">
+                    <option value="padrao">Ordenar por...</option>
+                    <option value="menor-preco">Menor Preço</option>
+                    <option value="maior-preco">Maior Preço</option>
+                    <option value="nome">Nome (A-Z)</option>
+                </select>
+
+                <button id="btn-carregar">Carregar Produtos</button>
+                <button id="btn-limpar" style="background-color: #6c757d; display:none;">Limpar Filtros</button>
+            </div>
+            
+            <p class="contador-texto">Produtos exibidos: <span id="contador-produtos">0</span></p>
+        </section>
+
+        <section class="area-produtos">
+            <div id="mensagem-carregando" style="display:none;">
+                ⏳ Carregando catálogo...
+            </div>
+            
+            <div id="lista-produtos" class="grid-produtos"></div>
+            
+            <p id="msg-erro" style="color: red; display: none; text-align: center;">Nenhum produto encontrado.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Developed by Nassau Codders</p>
+    </footer>
+
+    <div id="modal-detalhes" class="modal" style="display: none;">
+        <div class="modal-conteudo">
+            <span class="fechar-modal">&times;</span>
+            <img id="modal-img" src="" alt="">
+            <h2 id="modal-nome"></h2>
+            <p id="modal-desc"></p>
+            <div class="modal-info">
+                <p class="modal-preco"><strong>Preço: R$ <span id="modal-preco"></span></strong></p>
+                <p class="modal-estoque">Estoque: <span id="modal-estoque"></span> un.</p>
+            </div>
+            <button id="btn-adicionar-carrinho" class="btn-carrinho">🛒 Adicionar ao Carrinho</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

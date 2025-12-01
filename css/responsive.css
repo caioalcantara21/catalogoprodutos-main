@@ -1,0 +1,54 @@
+/* --- Ajustes para Tablets e Telas Médias (até 768px) --- */
+@media (max-width: 768px) {
+    
+    /* O container de filtros deixa de ser linha e vira coluna */
+    .filtros-container {
+        flex-direction: column;
+        align-items: stretch; /* Estica os itens para ocupar a largura */
+        gap: 15px;
+    }
+
+    /* Inputs e selects ocupam 100% da largura para facilitar o toque */
+    input[type="text"], 
+    select, 
+    button {
+        width: 100%;
+        margin-bottom: 5px;
+        height: 45px; /* Aumenta área de toque */
+    }
+
+    /* Ajuste do Grid de produtos */
+    .grid-produtos {
+        grid-template-columns: repeat(auto-fill, minmax(100%, 1fr)); /* 1 card por linha */
+        padding: 10px;
+    }
+
+    /* Ajuste da modal para não vazar da tela */
+    .modal-conteudo {
+        width: 90%;
+        margin: 5% auto;
+        padding: 15px;
+        max-height: 90vh; /* Evita que o modal fique maior que a tela */
+        overflow-y: auto; /* Adiciona rolagem se necessário */
+    }
+    
+    .modal-conteudo img {
+        max-height: 200px; /* Limita altura da imagem no mobile */
+        object-fit: contain;
+    }
+}
+
+/* --- Ajustes para Celulares Pequenos (até 480px) --- */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    .card h3 {
+        font-size: 1.1rem;
+    }
+    
+    header {
+        padding: 10px;
+    }
+}
